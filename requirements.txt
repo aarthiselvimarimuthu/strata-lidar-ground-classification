@@ -1,0 +1,5 @@
+flask>=3.0
+numpy>=1.24
+laspy[lazrs]>=2.4        # recommended: fast LAS decoding + LAZ support
+# PDAL (required for classification) is easiest via conda:
+#   conda install -c conda-forge pdal python-pdal
